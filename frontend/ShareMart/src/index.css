@@ -1,0 +1,10 @@
+/* slick-carousel default styles */
+.slick-slide img {
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+}
+.slick-prev:before,
+.slick-next:before {
+  color: black;
+}
